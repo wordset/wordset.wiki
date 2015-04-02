@@ -30,7 +30,15 @@ Switching to this much more freeform system we think is important for building o
 - [ ] API- Words split into Seqs -> Wordsets
 - [ ] API- Change the API to include seq searching
 - [ ] UI- Loading a page "/word/sushi" should load the Seq "sushi" and then grab it's associated wordset (note: the example path there will change with multi-language)
+- [ ] API- Create merger proposal
+- [ ] API- Create merger project, where we have multiple Seqs per words
 
 ### Multi-dialect/region support
 
 One of the things we're most excited about, is to help organize the languages that we are documenting. And, part of that is definitely fleshing out a far richer dialectal / regional notation and searching system than anyone else. Every language has lots of variety and we want to express that and help notate that. And, in fact, Hampton and Michael both write/speak a merged version of UK and American English, since their native dialects were different. Expressing this kind of stuff has been one of the hardest things to wrap our brains around, but we have a pretty solid idea at this point and think we are ready starting to implement it.
+
+A region is a subset of a dialect which is a subset of a language. Both meanings and Seqs can be tagged with regionality.
+
+- [ ] API- Build out basic Dialect/Region data objects
+- [ ] API- Pick initial english dialects / regions
+- [ ] API- Add concern to Seqs and Meanings
