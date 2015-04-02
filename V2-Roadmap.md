@@ -33,7 +33,7 @@ We can't claim to revolutionize language and only do it for English. It's absolu
 - [ ] API- change the data models, mostly POS-per-language, proposals-per-language, wordlist-per-language, etc
 - [ ] API- change the API to accept a lang parameter
 - [ ] API- add options for e.g. gender, etc. on a per-language basis
-- [ ] UI- integrate with a localization engine for the front end.. the buttons can't be in english!
+- [ ] UI- integrate with a localization engine for the front end.. the buttons can't be in English! [UI#15](/wordset/wordset-ui/issues/15)
 - [ ] UI- teach the Ember-Data models to know about languages
 - [ ] UI- update the app to not use the static POS system, and learn to dynamically load the list
 - [ ] UI- update paths from "word/sushi" to "en/sushi", etc.
