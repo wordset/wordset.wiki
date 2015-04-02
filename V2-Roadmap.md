@@ -24,9 +24,9 @@ A region is a subset of a dialect which is a subset of a language.
 
 Both meanings and Seqs can be tagged with regionality. For example, the seq "color" is chiefly used in the US. The seq for "scheme" is the same in all regions, but the *meaning* of "scheme" as a positive (governmental) plan is chiefly used in the UK.
 
-- [ ] API- Build out basic Dialect/Region data objects
-- [ ] API- Pick initial english dialects / regions
-- [ ] API- Add concern to Seqs and Meanings
+- [ ] API- Build out basic Dialect/Region data objects [API#13](/wordset/wordset/issues/13)
+- [ ] API- Pick initial english dialects / regions [API#14](/wordset/wordset/issues/14), see also [the language progress wiki page](/wordset/wordset/wiki/Language-Progress)
+- [ ] API- Add concern to Seqs and Meanings [API#15](/wordset/wordset/issues/15)
 - [ ] UI- display regionality next to the seq or the meaning.
 
 ### Multi-language support
