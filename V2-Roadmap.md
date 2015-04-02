@@ -12,7 +12,7 @@ Switching to this much more freeform system we think is important for building o
 
 - [ ] API- Words split into Seqs -> Wordsets [API#9](/wordset/wordset/issues/9)
 - [ ] API- Change the API to include seq searching [API#10](/wordset/wordset/issues/10)
-- [ ] UI- Loading a page "/word/sushi" should load the Seq "sushi" and then grab it's associated wordset (note: the example path there will change with multi-language)
+- [ ] UI- Loading a page "/word/sushi" should load the Seq "sushi" and then grab it's associated wordset (note: the example path there will change with multi-language) [UI#20](/wordset/wordset-ui/issues/20)
 - [ ] API- Create merger proposal [API#11](/wordset/wordset/issues/11)
 - [ ] API- Create merger project, where we have multiple Seqs per words [API#12](/wordset/wordset/issues/12)
 
