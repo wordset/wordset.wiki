@@ -35,11 +35,11 @@ We can't claim to revolutionize language and only do it for English. It's absolu
 - [ ] API- add options for e.g. gender, etc. on a per-language basis
 - [ ] UI- integrate with a localization engine for the front end.. the buttons can't be in English! [UI#15](/wordset/wordset-ui/issues/15)
 - [ ] UI- teach the Ember-Data models to know about languages
-- [ ] UI- update the app to not use the static POS system, and learn to dynamically load the list
+- [ ] UI- update the app to not use the static POS system, and learn to dynamically load the list [UI#18](/wordset/wordset-ui/issues/18)
 - [ ] UI- update paths from "word/sushi" to "en/sushi", etc. [UI#16](/wordset/wordset-ui/issues/16)
 - [ ] UI– display other aspects of a word not present in EN (e.g. in DE, the case or gender; in NO, Bokmål or Nynorsk) [UI#17](/wordset/wordset-ui/issues/17)
-- [ ] Project- find a good starting dictionary for a particular language (see [separate page on language options](/wordset/wordset/wiki/Language-Progress)
-- [ ] Project- select which language we are going to expand into first (see [separate page on language options](/wordset/wordset/wiki/Language-Progress)
+- [ ] Project- find a good starting dictionary for a particular language (see [separate page on language options](/wordset/wordset/wiki/Language-Progress))
+- [ ] Project- select which language we are going to expand into first (see [separate page on language options](/wordset/wordset/wiki/Language-Progress))
 - [ ] Community- put up a "sign up to help" link to start collecting people who can help in each language
 - [ ] Community- select a set of founding editors for another language (the last 3 kind of go together)
 
