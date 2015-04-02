@@ -45,7 +45,7 @@ We can't claim to revolutionize language and only do it for English. It's absolu
 
 ### Misc
 
-- [ ] UI- Make removal proposals more obviously a removal using visual clues.
+- [ ] UI- Make removal proposals more obviously a removal using visual clues.[UI#19](/wordset/wordset-ui/issues/19)
 - [ ] UI- Clean up Proposal code... it's pretty fugly with partials and stuff right now [UI#14](/wordset/wordset-ui/issues/14)
 - [ ] UI- Fix bug where validations don't work correctly during a Proposal Edit. [UI#12](/wordset/wordset-ui/issues/12)
 - [ ] API- Build in OAuth support [API#5](/wordset/wordset/issues/5)
