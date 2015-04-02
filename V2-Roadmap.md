@@ -33,7 +33,7 @@ Both meanings and Seqs can be tagged with regionality. For example, the seq "col
 
 We can't claim to revolutionize language and only do it for English. It's absolutely critical that we expand out into at least one other language in the coming months. In order to do this, we'll need to do some things first..
 
-- [ ] API- change the data models, mostly POS-per-language, proposals-per-language, wordlist-per-language, etc
+- [ ] API- change the data models, mostly POS-per-language, proposals-per-language, wordlist-per-language, etc. [API#17](/wordset/wordset/issues/17)
 - [ ] API- change the API to accept a lang parameter [API#8](/wordset/wordset/issues/8)
 - [ ] API- add options for e.g. gender, etc. on a per-language basis [API#7](/wordset/wordset/issues/7)
 - [ ] UI- integrate with a localization engine for the front end.. the buttons can't be in English! [UI#15](/wordset/wordset-ui/issues/15)
