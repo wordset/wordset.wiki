@@ -4,7 +4,7 @@
 Base set of words was [Wordnet](https://wordnet.princeton.edu/).
 
 ### Regionality
-
+We don't have regionality yet. Most US and Commonwealth spellings are present. However we need to figure out how granular we get. US/UK is an obvious split. What about Canada (CA) and Australia (AU)? New Zealand? India?
 
 ## German – DE ##
 
