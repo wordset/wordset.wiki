@@ -36,7 +36,7 @@ We can't claim to revolutionize language and only do it for English. It's absolu
 - [ ] UI- integrate with a localization engine for the front end.. the buttons can't be in English! [UI#15](/wordset/wordset-ui/issues/15)
 - [ ] UI- teach the Ember-Data models to know about languages
 - [ ] UI- update the app to not use the static POS system, and learn to dynamically load the list
-- [ ] UI- update paths from "word/sushi" to "en/sushi", etc.
+- [ ] UI- update paths from "word/sushi" to "en/sushi", etc. [UI#16](/wordset/wordset-ui/issues/16)
 - [ ] UI– display other aspects of a word not present in EN (e.g. in DE, the case or gender; in NO, Bokmål or Nynorsk)
 - [ ] Project- find a good starting dictionary for a particular language
 - [ ] Project- select which language we are going to expand into first
