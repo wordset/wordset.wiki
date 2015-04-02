@@ -4,23 +4,6 @@ Wordset is our baby. We've built it to a point that it's actually currently the 
 
 This is an attempt to write up the goals of the project over the coming months (I almost wrote "couple of months", but public documents aren't a place to be too eager). There are lists of things that need to get done to match the goal above, and they are tagged as Project, Community, API, or UI.
 
-### Multi-language support
-
-We can't claim to revolutionize language and only do it for English. It's absolutely critical that we expand out into at least one other language in the coming months. In order to do this, we'll need to do some things first..
-
-- [ ] API- change the data models, mostly POS-per-language, proposals-per-language, wordlist-per-language, etc
-- [ ] API- change the API to accept a lang parameter
-- [ ] API- add options for e.g. gender, etc. on a per-language basis
-- [ ] UI- integrate with a localization engine for the front end.. the buttons can't be in english!
-- [ ] UI- teach the Ember-Data models to know about languages
-- [ ] UI- update the app to not use the static POS system, and learn to dynamically load the list
-- [ ] UI- update paths from "word/sushi" to "en/sushi", etc.
-- [ ] UI– display other aspects of a word not present in EN (e.g. in DE, the case or gender; in NO, Bokmål or Nynorsk)
-- [ ] Project- find a good starting dictionary for a particular language
-- [ ] Project- select which language we are going to expand into first
-- [ ] Community- put up a "sign up to help" link to start collecting people who can help in each language
-- [ ] Community- select a set of founding editors for another language (the last 3 kind of go together)
-
 ### Seqs (Sequences)
 
 [See this longer discussion of Seqs](seqs)
@@ -42,3 +25,20 @@ A region is a subset of a dialect which is a subset of a language. Both meanings
 - [ ] API- Build out basic Dialect/Region data objects
 - [ ] API- Pick initial english dialects / regions
 - [ ] API- Add concern to Seqs and Meanings
+
+### Multi-language support
+
+We can't claim to revolutionize language and only do it for English. It's absolutely critical that we expand out into at least one other language in the coming months. In order to do this, we'll need to do some things first..
+
+- [ ] API- change the data models, mostly POS-per-language, proposals-per-language, wordlist-per-language, etc
+- [ ] API- change the API to accept a lang parameter
+- [ ] API- add options for e.g. gender, etc. on a per-language basis
+- [ ] UI- integrate with a localization engine for the front end.. the buttons can't be in english!
+- [ ] UI- teach the Ember-Data models to know about languages
+- [ ] UI- update the app to not use the static POS system, and learn to dynamically load the list
+- [ ] UI- update paths from "word/sushi" to "en/sushi", etc.
+- [ ] UI– display other aspects of a word not present in EN (e.g. in DE, the case or gender; in NO, Bokmål or Nynorsk)
+- [ ] Project- find a good starting dictionary for a particular language
+- [ ] Project- select which language we are going to expand into first
+- [ ] Community- put up a "sign up to help" link to start collecting people who can help in each language
+- [ ] Community- select a set of founding editors for another language (the last 3 kind of go together)
