@@ -18,13 +18,16 @@ Switching to this much more freeform system we think is important for building o
 
 ### Multi-dialect/region support
 
-One of the things we're most excited about, is to help organize the languages that we are documenting. And, part of that is definitely fleshing out a far richer dialectal / regional notation and searching system than anyone else. Every language has lots of variety and we want to express that and help notate that. And, in fact, Hampton and Michael both write/speak a merged version of UK and American English, since their native dialects were different. Expressing this kind of stuff has been one of the hardest things to wrap our brains around, but we have a pretty solid idea at this point and think we are ready starting to implement it.
+One of the things we're most excited about is to help organize the languages that we are documenting. Part of that is definitely fleshing out a far richer dialectal / regional notation and searching system than anyone else. Every language has lots of variety and we want to express that and help notate that. In fact, Hampton and Michael both write/speak a merged version of UK and American English, since their native dialects were different. Expressing this kind of stuff has been one of the hardest things to wrap our brains around, but we have a pretty solid idea at this point and think we are ready starting to implement it.
 
-A region is a subset of a dialect which is a subset of a language. Both meanings and Seqs can be tagged with regionality.
+A region is a subset of a dialect which is a subset of a language. 
+
+Both meanings and Seqs can be tagged with regionality. For example, the seq "color" is chiefly used in the US. The seq for "scheme" is the same in all regions, but the *meaning* of "scheme" as a positive (governmental) plan is chiefly used in the UK.
 
 - [ ] API- Build out basic Dialect/Region data objects
 - [ ] API- Pick initial english dialects / regions
 - [ ] API- Add concern to Seqs and Meanings
+- [ ] UI- display regionality next to the seq or the meaning.
 
 ### Multi-language support
 
