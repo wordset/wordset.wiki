@@ -27,7 +27,7 @@ Both meanings and Seqs can be tagged with regionality. For example, the seq "col
 - [ ] API- Build out basic Dialect/Region data objects [API#13](/wordset/wordset/issues/13)
 - [ ] API- Pick initial english dialects / regions [API#14](/wordset/wordset/issues/14), see also [the language progress wiki page](/wordset/wordset/wiki/Language-Progress)
 - [ ] API- Add concern to Seqs and Meanings [API#15](/wordset/wordset/issues/15)
-- [ ] UI- display regionality next to the seq or the meaning.
+- [ ] UI- display regionality next to the seq or the meaning. [UI#23](/wordset/wordset-ui/issues/23)
 
 ### Multi-language support
 
