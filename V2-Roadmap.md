@@ -49,4 +49,4 @@ We can't claim to revolutionize language and only do it for English. It's absolu
 - [ ] UI- Clean up Proposal code... it's pretty fugly with partials and stuff right now
 - [ ] UI- Fix bug where validations don't work correctly during a Proposal Edit. [UI#12](/wordset/wordset-ui/issues/12)
 - [ ] API- Build in OAuth support [API#5](/wordset/wordset/issues/5)
-- [ ] UI- Switch from ghetto "ember-auth" implementation to Torii [UI#13](/wordset/wordset-ui/issues/13)
+- [ ] UI- Switch from not-so-good "ember-auth" implementation to Torii [UI#13](/wordset/wordset-ui/issues/13)
