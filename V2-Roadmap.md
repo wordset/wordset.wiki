@@ -11,9 +11,9 @@ This is an attempt to write up the goals of the project over the coming months (
 Switching to this much more freeform system we think is important for building out the future of Wordset. 
 
 - [x] API- Words split into Seqs -> Words [API#9](/wordset/wordset/issues/9)
-- [ ] API- Words changed to be Wordsets 
-- [ ] API- Change the API to include seq searching [API#10](/wordset/wordset/issues/10)
-- [ ] UI- Loading a page "/word/sushi" should load the Seq "sushi" and then grab it's associated wordset (note: the example path there will change with multi-language) [UI#20](/wordset/wordset-ui/issues/20)
+- [x] API- Words changed to be Wordsets 
+- [x] API- Change the API to include seq searching [API#10](/wordset/wordset/issues/10)
+- [x] UI- Loading a page "/word/sushi" should load the Seq "sushi" and then grab it's associated wordset (note: the example path there will change with multi-language) [UI#20](/wordset/wordset-ui/issues/20)
 - [ ] API- Create merger proposal [API#11](/wordset/wordset/issues/11)
 - [ ] API- Create merger project, where we have multiple Seqs per words [API#12](/wordset/wordset/issues/12)
 
@@ -35,12 +35,12 @@ Both meanings and Seqs can be tagged with regionality. For example, the seq "col
 We can't claim to revolutionize language and only do it for English. It's absolutely critical that we expand out into at least one other language in the coming months. In order to do this, we'll need to do some things first..
 
 - [ ] API- change the data models, mostly POS-per-language, proposals-per-language, wordlist-per-language, etc. [API#17](/wordset/wordset/issues/17)
-- [ ] API- change the API to accept a lang parameter [API#8](/wordset/wordset/issues/8)
+- [x] API- change the API to accept a lang parameter [API#8](/wordset/wordset/issues/8)
 - [ ] API- add options for e.g. gender, etc. on a per-language basis [API#7](/wordset/wordset/issues/7)
 - [ ] UI- integrate with a localization engine for the front end.. the buttons can't be in English! [UI#15](/wordset/wordset-ui/issues/15)
-- [ ] UI- teach the Ember-Data models to know about languages [UI#21](/wordset/wordset-ui/issues/21)
+- [x] UI- teach the Ember-Data models to know about languages [UI#21](/wordset/wordset-ui/issues/21)
 - [ ] UI- update the app to not use the static POS system, and learn to dynamically load the list [UI#18](/wordset/wordset-ui/issues/18)
-- [ ] UI- update paths from "word/sushi" to "en/sushi", etc. [UI#16](/wordset/wordset-ui/issues/16)
+- [x] UI- update paths from "word/sushi" to "en/sushi", etc. [UI#16](/wordset/wordset-ui/issues/16)
 - [ ] UI– display other aspects of a word not present in EN (e.g. in DE, the case or gender; in NO, Bokmål or Nynorsk) [UI#17](/wordset/wordset-ui/issues/17)
 - [ ] Project- find a good starting dictionary for a particular language (see [separate page on language options](/wordset/wordset/wiki/Language-Progress))
 - [ ] Project- select which language we are going to expand into first (see [separate page on language options](/wordset/wordset/wiki/Language-Progress))
