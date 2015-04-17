@@ -4,7 +4,7 @@
 Base set of words was [Wordnet](https://wordnet.princeton.edu/).
 
 ### Regionality
-We don't have regionality yet. Most US and Commonwealth spellings are present. However we need to figure out how granular we get. US/UK is an obvious split. What about Canada (CA) and Australia (AU)? New Zealand? India?
+We should add two main variants: British English and North American English. These two main variants have sub-groups. In North American English there will be U.S. and Canada. In British English there will be U.K., Ireland, India, Australia, New Zealand, South African, and Caribbean.
 
 ## German – DE ##
 
