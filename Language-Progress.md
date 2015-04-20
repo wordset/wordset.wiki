@@ -16,7 +16,9 @@ Initially, we are focusing only on Language / Dialect, and then will move onto b
 Base set of words was imported from [Wordnet](https://wordnet.princeton.edu/).
 
 ### Dialects
-There are two main English dialects: British English and North American English. These two main dialects have sub-groups. In North American English there will be U.S., Canadian, AAVE, and Creole. In British English there will be U.K., Ireland, India, Australia, New Zealand, South African, and Caribbean.
+There are two main English dialects: British English and North American English. These two main dialects have sub-groups. In North American English there will be U.S., Canadian, AAVE, and Creole. In British English there will be U.K., Ireland, India, Australia, New Zealand, South African, and Caribbean. 
+
+Discussion of this grouping is found [in this GitHub issue](/wordset/wordset#14).
 
 ## German – DE ##
 
@@ -25,7 +27,7 @@ Not been chosen yet; here are some possibilities:
 - OpenThesaurus: [https://www.openthesaurus.de/about/download](https://www.openthesaurus.de/about/download) – this is just a list of words, though, no meanings associated with it
 - Full Lexicon: [http://www.danielnaber.de/morphologie/index_en.html](http://www.danielnaber.de/morphologie/index_en.html), plus [extra information on the Daniel Naber one](http://www.wolfganglezius.de/doku.php?id=cl:morphy#download)
 
-### Regionality / Variants
+### Dialects
 Austrian, Swiss, and German are the three main types of German. 
 
 I don't know if/how we'll classify the more granular regions of these countries. I believe that there's far more regionality than that. We (or whoever helps us lead the DE-branch) would have to decide how much dialect to include.
@@ -34,5 +36,5 @@ I don't know if/how we'll classify the more granular regions of these countries.
 
 ### Base words
 
-### Regionality / Variants
+### Dialects
 Norwegian has two variants: Bokmål and Nynorsk.
