@@ -22,4 +22,12 @@ For instance, if someone consumes our dictionary via API and they want to use an
 
 ## Mock-up 
 
+The page will be laid out much like the proposal page. There will be the sentence on the left, with a moving underline (karaoke-style) highlighting the current word.
+
+There will be options to skip the word or mark it as a proper noun.
+
 ![select_meaning](https://cloud.githubusercontent.com/assets/108884/7241326/fb8e3aba-e76c-11e4-95e5-81c80078f857.png)
+
+On the right there will be the current word, plus options to choose the part of speech if there are multiples associated with the word. Clicking on one will narrow down the definitions below.
+
+Clicking on a definition will select it as the most appropriate definition for the current sentence.
