@@ -19,3 +19,6 @@ When Collaborator's are on our site, working in the categorization interface, we
 We also are considering using these sentences as example sentences in the dictionary, with the approval of each Content Source. If we catalogue the meaning of the word "sushi" because it showed up in a Content Source sentence, we would then possibly use the sentence from the content source in our dictionary as an official example of usage. The Content Source keeps copyright, but allows the usage of the sentence as a reusable example, if attribution is given.
 
 For instance, if someone consumes our dictionary via API and they want to use an example sentence that comes from a Content Source, they would have to provide equal credit and linkage in their application. If it were a word game, that word game would have to give credit to the Content Source.
+
+## Mock-up 
+
