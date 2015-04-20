@@ -18,7 +18,7 @@ Base set of words was imported from [Wordnet](https://wordnet.princeton.edu/).
 ### Dialects
 There are two main English dialects: British English and North American English. These two main dialects have sub-groups. In North American English there will be U.S., Canadian, AAVE, and Creole. In British English there will be U.K., Ireland, India, Australia, New Zealand, South African, and Caribbean. 
 
-Discussion of this grouping is found [in this GitHub issue](/wordset/wordset#14).
+Discussion of this grouping is found [in this GitHub issue](/wordset/wordset/issue#14).
 
 ## German – DE ##
 
