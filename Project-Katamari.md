@@ -22,3 +22,4 @@ For instance, if someone consumes our dictionary via API and they want to use an
 
 ## Mock-up 
 
+![select_meaning](https://cloud.githubusercontent.com/assets/108884/7241326/fb8e3aba-e76c-11e4-95e5-81c80078f857.png)
